@@ -10,7 +10,7 @@
 - 💡 I love building projects that solve real-world problems  
 - 🎯 Goal: **Become a highly skilled java developer with 20 LPA+ potential**
 - 📫 Reach me at: **bhuvaneshwarantu1004@gmail.com**
-
+- Portfolio: **https://btu-portfolio-sample.netlify.app/**
 ---
 
 ## 🛠️ Skills & Tools
